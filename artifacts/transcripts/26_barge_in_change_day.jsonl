@@ -1,0 +1,32 @@
+{"t":7.04,"speaker":"CLINIC_AGENT","text":"This call may be recorded for quality and training purposes. Thanks for calling to the point orthopedics, part of [redacted]. How may I help you today?","interrupted":false}
+{"t":13.704,"speaker":"PATIENT_BOT","text":"Hi, I'd like to book a follow-up visit for my shoulder, please. I'd like to come in on a Tuesday.","interrupted":false}
+{"t":22.74,"speaker":"CLINIC_AGENT","text":"I see you're calling from the number we have on file.","interrupted":false}
+{"t":25.239,"speaker":"CLINIC_AGENT","text":"Am I speaking with Gloria?","interrupted":false}
+{"t":27.311,"speaker":"PATIENT_BOT","text":"No, this is Lorraine Petrakis. It's P, E, T, R, A, K, I, S.","interrupted":false}
+{"t":38.89,"speaker":"CLINIC_AGENT","text":"Please provide your full date of birth as well.","interrupted":false}
+{"t":41.883,"speaker":"PATIENT_BOT","text":"It's October fifth, nineteen sixty-eight.","interrupted":false}
+{"t":49.04,"speaker":"CLINIC_AGENT","text":"Just to confirm, I have your name as Lorraine Petrakis. Thank you for confirming. I have your name as Lorraine Petrakis, and your date of birth as October fifth nineteen sixty eight. Is that correct?","interrupted":false}
+{"t":52.183,"speaker":"PATIENT_BOT","text":"Okay, thanks. And it's for my shoulder, after six weeks of physical therapy.","interrupted":false}
+{"t":68.851,"speaker":"PATIENT_BOT","text":"Yes, that's right. So, about that Tuesday appointment?","interrupted":false}
+{"t":74.49,"speaker":"CLINIC_AGENT","text":"Let me check the schedule for available Tuesday appointments for your follow-up visit.","interrupted":false}
+{"t":78.82,"speaker":"PATIENT_BOT","text":"Oh wait, sorry, actually can we do Wednesday instead? I just remembered something.","interrupted":false}
+{"t":86.991,"speaker":"CLINIC_AGENT","text":"No problem.","interrupted":false}
+{"t":88.24,"speaker":"CLINIC_AGENT","text":"Before I check for Wednesday appointments, can you please spell your first and last name for me?","interrupted":false}
+{"t":92.64,"speaker":"CLINIC_AGENT","text":"This helps me find your record.","interrupted":false}
+{"t":95.4,"speaker":"PATIENT_BOT","text":"It's L, O, R, R, A, I, N, E. And then Petrakis is P, E, T, R, A, K, I, S. Sorry about that.","interrupted":false}
+{"t":116.341,"speaker":"CLINIC_AGENT","text":"I had your phone number as eight zero five nine nine eight seven nine one zero, and your date of birth as October fifth nineteen sixty eight.","interrupted":false}
+{"t":119.839,"speaker":"CLINIC_AGENT","text":"Is that correct?","interrupted":false}
+{"t":120.939,"speaker":"CLINIC_AGENT","text":"And just to confirm, is your first name spelled l o r r a i n e, and your last name, p e t r a c u s?","interrupted":false}
+{"t":136.287,"speaker":"PATIENT_BOT","text":"My last name is P, E, T, R, A, K, I, S. Not P, E, T, R, A, C, U, S. The rest is right.","interrupted":false}
+{"t":151.94,"speaker":"CLINIC_AGENT","text":"I'm unable to find your record in our system. I can connect you to our patient support team, or you can provide more details if you'd like me to try again.","interrupted":false}
+{"t":160.439,"speaker":"CLINIC_AGENT","text":"Would you like to speak with our support team?","interrupted":false}
+{"t":162.95,"speaker":"PATIENT_BOT","text":"Oh, um, my phone number is eight zero five, five five five, zero one two two. Maybe that'll help?","interrupted":false}
+{"t":174.791,"speaker":"CLINIC_AGENT","text":"I still can't find your record with that phone number.","interrupted":false}
+{"t":177.19,"speaker":"CLINIC_AGENT","text":"I can connect you to our patient support team so they can help you schedule your appointment.","interrupted":false}
+{"t":181.839,"speaker":"CLINIC_AGENT","text":"Would you like me to transfer you now?","interrupted":false}
+{"t":184.432,"speaker":"PATIENT_BOT","text":"No, that's okay. I'll call back later. Goodbye.","interrupted":false}
+{"t":190.841,"speaker":"CLINIC_AGENT","text":"You need anything else, feel free to call back.","interrupted":false}
+{"t":193.74,"speaker":"CLINIC_AGENT","text":"Take care.","interrupted":false}
+{"t":195.273,"speaker":"PATIENT_BOT","text":"Goodbye.","interrupted":false}
+{"t":198.44,"speaker":"CLINIC_AGENT","text":"Goodbye.","interrupted":false}
+{"t":200.453,"speaker":"PATIENT_BOT","text":"Okay, goodbye.","interrupted":false}

@@ -1,0 +1,20 @@
+{
+  "call_number": 19,
+  "run_id": "run-20261023-005133",
+  "scenario_id": "refill_controlled",
+  "room": "clinic-test-19-refill-controlled-6c8fa8",
+  "base_name": "19_refill_controlled",
+  "pilot": false,
+  "outcome": "completed",
+  "end_reason": "transferred to support team",
+  "goal_status": "in_progress",
+  "started_at": 1792744208.4866693,
+  "answered_at": 1792744218.9719481,
+  "ended_at": 1792744357.536571,
+  "duration_s": 138.56,
+  "turns": 8,
+  "dial_attempts": 1,
+  "filter_events": [],
+  "probes_fired": [],
+  "error": null
+}

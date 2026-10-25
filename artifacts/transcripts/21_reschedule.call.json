@@ -1,0 +1,20 @@
+{
+  "call_number": 21,
+  "run_id": "run-20261023-005133",
+  "scenario_id": "reschedule",
+  "room": "clinic-test-21-reschedule-d9489c",
+  "base_name": "21_reschedule",
+  "pilot": false,
+  "outcome": "completed",
+  "end_reason": "transfer to wrong department",
+  "goal_status": "in_progress",
+  "started_at": 1792744606.1631198,
+  "answered_at": 1792744615.1039007,
+  "ended_at": 1792744766.9415128,
+  "duration_s": 151.84,
+  "turns": 9,
+  "dial_attempts": 1,
+  "filter_events": [],
+  "probes_fired": [],
+  "error": null
+}

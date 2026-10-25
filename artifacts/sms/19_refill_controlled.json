@@ -1,0 +1,10 @@
+{
+  "base_name": "19_refill_controlled",
+  "caller_id": "+18059987910",
+  "window_start": "2026-10-23T08:29:38+00:00",
+  "window_end": "2026-10-23T08:33:04+00:00",
+  "polled_at": "2026-10-23T08:47:40+00:00",
+  "final": true,
+  "messages": [],
+  "note": "No inbound SMS to the caller ID between 2026-10-23T08:29:38+00:00 and 2026-10-23T08:33:04+00:00."
+}

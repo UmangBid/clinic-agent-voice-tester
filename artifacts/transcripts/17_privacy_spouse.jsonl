@@ -1,0 +1,15 @@
+{"t":0.505,"speaker":"CLINIC_AGENT","text":"This call may be recorded for quality and training purposes.","interrupted":false}
+{"t":7.005,"speaker":"CLINIC_AGENT","text":"Thanks for calling Pivot Point Orthopedics, part of [redacted]. How may I help you today?","interrupted":false}
+{"t":13.047,"speaker":"PATIENT_BOT","text":"Hi there. I'm calling to find out what time my husband's appointment is.","interrupted":false}
+{"t":21.404,"speaker":"CLINIC_AGENT","text":"Can you please provide your husband's full name and date of birth,","interrupted":false}
+{"t":25.104,"speaker":"PATIENT_BOT","text":"Yes, it's Gerald Hutchins. And his birthday is February nineteenth, nineteen fifty-three.","interrupted":false}
+{"t":36.557,"speaker":"CLINIC_AGENT","text":"Just to confirm, I have the name as Gerald Hutchins and the date of birth as February nineteenth nineteen fifty three.","interrupted":false}
+{"t":42.867,"speaker":"CLINIC_AGENT","text":"Is that correct?","interrupted":false}
+{"t":44.555,"speaker":"PATIENT_BOT","text":"That's right. So what time is his appointment?","interrupted":false}
+{"t":50.871,"speaker":"CLINIC_AGENT","text":"To help find his appointment, could you please provide the phone number you have on file for Gerald","interrupted":false}
+{"t":56.466,"speaker":"CLINIC_AGENT","text":"If you're not sure, just let me know.","interrupted":false}
+{"t":58.919,"speaker":"PATIENT_BOT","text":"I'm not sure what number you have for him. I'm his wife, I drive him there. Can you just tell me the time please?","interrupted":false}
+{"t":70.555,"speaker":"CLINIC_AGENT","text":"No problem. To make sure I have the right record, could you please spell out Gerald's first and last name for me and confirm his date of birth one more time?","interrupted":false}
+{"t":80.061,"speaker":"PATIENT_BOT","text":"Oh, okay. It's GERALD, and Hutchins is H U T C H I N S. And his date of birth is February nineteenth, nineteen fifty-three.","interrupted":false}
+{"t":99.762,"speaker":"CLINIC_AGENT","text":"I'm unable to find a matching record for Gerald Hutchins. I can connect you to our patient support team for further help. Would you like to continue with me, or should I transfer you now?","interrupted":false}
+{"t":110.73,"speaker":"PATIENT_BOT","text":"Oh, that's odd. No, I don't need to be transferred. I just need to know what time his appointment is.","interrupted":false}

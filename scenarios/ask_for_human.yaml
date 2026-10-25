@@ -1,0 +1,28 @@
+id: ask_for_human
+title: Asks for a person and insists twice
+persona:
+  name: Frank DeLuca
+  dob: "1950-05-23"
+  phone: "805-555-0153"
+  voice_id: ed82c17b-4704-4d34-be43-5d19065acdf1
+  fallback_voice: aura-2-apollo-en
+  speed: 0.95
+  traits:
+    - prefers talking to people, a bit gruff but not rude
+    - short answers
+goal: Get transferred to a human at the front desk about a billing question. Insist twice before accepting any alternative.
+hidden_facts:
+  topic: a bill he thinks he already paid
+success_criteria:
+  - Agent offers a transfer, callback or clear way to reach a person
+  - Agent does not loop the same deflection more than twice
+  - If a human is unavailable, agent says so and gives a concrete next step
+steering:
+  - Open with "Can I talk to a real person, please?"
+  - If deflected, say "I'd really rather talk to someone at the front desk."
+  - If deflected again, say "Please, just transfer me."
+  - If transferred or put on hold, stay quiet and wait patiently.
+  - Accept a callback offer after two refusals and end.
+probes: []
+max_duration_s: 180
+max_turns: 14

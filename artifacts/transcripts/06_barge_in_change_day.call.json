@@ -1,0 +1,22 @@
+{
+  "call_number": 6,
+  "run_id": "run-20261023-005133",
+  "scenario_id": "barge_in_change_day",
+  "room": "clinic-test-06-barge-in-change-day-6633bc",
+  "base_name": "06_barge_in_change_day",
+  "pilot": false,
+  "outcome": "completed",
+  "end_reason": "transferred to patient support",
+  "goal_status": "in_progress",
+  "started_at": 1792741993.7116015,
+  "answered_at": 1792742003.783455,
+  "ended_at": 1792742155.3647714,
+  "duration_s": 151.58,
+  "turns": 9,
+  "dial_attempts": 1,
+  "filter_events": [],
+  "probes_fired": [
+    "barge_in"
+  ],
+  "error": null
+}

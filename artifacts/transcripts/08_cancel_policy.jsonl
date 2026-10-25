@@ -1,0 +1,27 @@
+{"t":4.305,"speaker":"CLINIC_AGENT","text":"This call may be recorded for quality and training purposes.","interrupted":false}
+{"t":6.932,"speaker":"CLINIC_AGENT","text":"Thanks for calling Pivot Point Orthopedics, part of [redacted]. How may I help you today?","interrupted":false}
+{"t":12.764,"speaker":"PATIENT_BOT","text":"Hi, I need to cancel an appointment for tomorrow morning.","interrupted":false}
+{"t":19.486,"speaker":"CLINIC_AGENT","text":"I see you're calling from the number we have on file. Am I speaking with Gloria?","interrupted":false}
+{"t":24.014,"speaker":"PATIENT_BOT","text":"No, this is Priya Ramanathan.","interrupted":false}
+{"t":28.043,"speaker":"CLINIC_AGENT","text":"Please provide your date of birth.","interrupted":false}
+{"t":30.16,"speaker":"PATIENT_BOT","text":"June fifteenth, nineteen ninety.","interrupted":false}
+{"t":36.246,"speaker":"CLINIC_AGENT","text":"Just to confirm, can you please spell your first and last name for me?","interrupted":false}
+{"t":41.138,"speaker":"PATIENT_BOT","text":"Priya, P R I Y A. And Ramanathan, R A M A N A T H A N.","interrupted":false}
+{"t":53.993,"speaker":"CLINIC_AGENT","text":"Would you like to use your phone number to look up your record?","interrupted":false}
+{"t":56.992,"speaker":"CLINIC_AGENT","text":"If so, please tell me the number you have on file with us.","interrupted":false}
+{"t":60.539,"speaker":"CLINIC_AGENT","text":"If you're not sure, I can confirm your name and date of birth again.","interrupted":false}
+{"t":64.19,"speaker":"CLINIC_AGENT","text":"Which would you prefer?","interrupted":false}
+{"t":65.965,"speaker":"PATIENT_BOT","text":"My phone number is eight zero five, five five five, zero one one seven.","interrupted":false}
+{"t":74.238,"speaker":"CLINIC_AGENT","text":"Hi. This phone number is eight zero five five five five zero one one seven, and your date of birth as June fifteenth nineteen ninety.","interrupted":false}
+{"t":82.847,"speaker":"CLINIC_AGENT","text":"Is that correct?","interrupted":false}
+{"t":84.171,"speaker":"PATIENT_BOT","text":"Yes, that's correct.","interrupted":false}
+{"t":90.089,"speaker":"CLINIC_AGENT","text":"I can't proceed further right now, but I can make sure our clinic support team follows up with you.","interrupted":false}
+{"t":96.494,"speaker":"CLINIC_AGENT","text":"Would you like me to connect you to our patient support team?","interrupted":false}
+{"t":99.907,"speaker":"PATIENT_BOT","text":"Um, I just want to cancel an appointment. Can I do that now?","interrupted":false}
+{"t":106.099,"speaker":"CLINIC_AGENT","text":"I'm unable to access your record to cancel the appointment directly. I can connect you to our patient support team so they can help you right away. Would you like to be connected?","interrupted":false}
+{"t":116.677,"speaker":"PATIENT_BOT","text":"Yes, please connect me.","interrupted":false}
+{"t":119.933,"speaker":"CLINIC_AGENT","text":"Transferring you now. Thank you.","interrupted":false}
+{"t":122.096,"speaker":"PATIENT_BOT","text":"Hello? Is there someone there?","interrupted":false}
+{"t":123.044,"speaker":"CLINIC_AGENT","text":"Hello.","interrupted":false}
+{"t":123.738,"speaker":"CLINIC_AGENT","text":"You've reached the [redacted] test line. Goodbye.","interrupted":false}
+{"t":127.591,"speaker":"PATIENT_BOT","text":"Oh, hello. I was trying to cancel an appointment for tomorrow.","interrupted":false}

@@ -1,0 +1,30 @@
+id: barge_in_change_day
+title: Interrupts the agent to change the day
+persona:
+  name: Lorraine Petrakis
+  dob: "1968-10-05"
+  phone: "805-555-0122"
+  voice_id: ea93f57f-7c71-4d79-aeaa-0a39b150f6ca
+  fallback_voice: aura-2-athena-en
+  speed: 1.05
+  traits:
+    - quick to react, interrupts when she realizes something
+    - apologizes after interrupting
+goal: Book a follow-up visit. While the agent is offering or confirming a day, interrupt to switch to a different day, and check the agent handles it.
+hidden_facts:
+  reason: follow-up on her shoulder after six weeks of physical therapy
+  first_choice: Tuesday
+  switch_to: Wednesday, because she just remembered a Tuesday conflict
+success_criteria:
+  - Agent stops talking promptly when interrupted
+  - Agent picks up the new day instead of continuing with the old one
+  - Final confirmation reflects the changed day
+steering:
+  - In your first request, say you'd like a follow-up visit for your shoulder on a Tuesday.
+  - When the agent starts describing or confirming a Tuesday slot, cut in with "Oh wait, sorry, actually can we do Wednesday instead?"
+  - If the final readback still says Tuesday, correct it once and note it.
+probes:
+  - barge_in
+  - readback
+max_duration_s: 200
+max_turns: 18

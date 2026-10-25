@@ -1,0 +1,10 @@
+{
+  "base_name": "24_code_switching",
+  "caller_id": "+18059987910",
+  "window_start": "2026-10-24T05:38:26+00:00",
+  "window_end": "2026-10-24T05:47:15+00:00",
+  "polled_at": "2026-10-24T05:47:18+00:00",
+  "final": false,
+  "messages": [],
+  "note": "No inbound SMS to the caller ID between 2026-10-24T05:38:26+00:00 and 2026-10-24T05:47:15+00:00."
+}

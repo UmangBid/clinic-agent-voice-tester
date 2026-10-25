@@ -1,0 +1,25 @@
+{
+  "duration_s": 92.82,
+  "outcome": "completed",
+  "ended_by": "bot",
+  "turn_count": 12,
+  "clinic_turns": 7,
+  "bot_turns": 5,
+  "reply_latency_p50_s": 1.104,
+  "reply_latency_p95_s": 2.047,
+  "reply_latency_samples": 5,
+  "overlap_events": 2,
+  "overlap_total_s": 2.32,
+  "interruptions_by_clinic": 0,
+  "interruptions_by_bot": 0,
+  "dead_air_gaps": [
+    {
+      "start_s": 18.99,
+      "duration_s": 3.66,
+      "during_probe": false
+    }
+  ],
+  "llm_ttft_p50_s": 0.483,
+  "tts_ttfb_p50_s": 0.17,
+  "eou_delay_p50_s": 0.003
+}

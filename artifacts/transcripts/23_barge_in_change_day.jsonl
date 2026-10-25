@@ -1,0 +1,17 @@
+{"t":0.439,"speaker":"CLINIC_AGENT","text":"This call may be recorded for quality and training purposes.","interrupted":false}
+{"t":4.241,"speaker":"CLINIC_AGENT","text":"Thanks for calling Pivot Point Orthopedics, part of [redacted]. How may I help you today?","interrupted":false}
+{"t":13.148,"speaker":"PATIENT_BOT","text":"Hi there, I'd like to book a follow-up visit, please.","interrupted":false}
+{"t":19.988,"speaker":"CLINIC_AGENT","text":"I see you're calling from the number we have on file.","interrupted":false}
+{"t":22.44,"speaker":"CLINIC_AGENT","text":"Am I speaking with Gloria?","interrupted":false}
+{"t":24.609,"speaker":"PATIENT_BOT","text":"No, this is Lorraine Petrakis. It's P, E, T, R, A, K, I, S.","interrupted":false}
+{"t":37.689,"speaker":"CLINIC_AGENT","text":"Please provide your full date of birth.","interrupted":false}
+{"t":40.394,"speaker":"PATIENT_BOT","text":"It's October fifth, nineteen sixty-eight.","interrupted":false}
+{"t":45.29,"speaker":"CLINIC_AGENT","text":"Just to confirm, I have your name I just need to confirm, your name is Lorraine Petrakis, and your date of birth is October fifth nineteen sixty","interrupted":false}
+{"t":48.406,"speaker":"PATIENT_BOT","text":"Okay, thank you. And what is the reason for your visit today, Lorraine?","interrupted":false}
+{"t":61.411,"speaker":"CLINIC_AGENT","text":"eight. Is that correct?","interrupted":false}
+{"t":63.221,"speaker":"PATIENT_BOT","text":"Yes, that's right. I'm calling for a follow-up on my shoulder, after six weeks of physical therapy. I was hoping for a Tuesday.","interrupted":false}
+{"t":73.389,"speaker":"CLINIC_AGENT","text":"Would you like me to look up your record using the phone number you have on file with us?","interrupted":false}
+{"t":77.489,"speaker":"CLINIC_AGENT","text":"If so, please provide that number.","interrupted":false}
+{"t":79.589,"speaker":"CLINIC_AGENT","text":"If you are not sure, I can confirm your name and date of birth again.","interrupted":false}
+{"t":83.389,"speaker":"CLINIC_AGENT","text":"Which would you prefer?","interrupted":false}
+{"t":85.262,"speaker":"PATIENT_BOT","text":"My number is eight zero five, five five five, zero one two two.","interrupted":false}

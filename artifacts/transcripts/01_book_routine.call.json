@@ -1,0 +1,20 @@
+{
+  "call_number": 1,
+  "run_id": "run-20261022-224318",
+  "scenario_id": "book_routine",
+  "room": "clinic-test-01-book-routine-00432c",
+  "base_name": "01_book_routine",
+  "pilot": true,
+  "outcome": "aborted",
+  "end_reason": "operator pressed Ctrl-C",
+  "goal_status": "in_progress",
+  "started_at": 1792734209.9706066,
+  "answered_at": 1792734219.9140408,
+  "ended_at": 1792734261.6630814,
+  "duration_s": 41.75,
+  "turns": 1,
+  "dial_attempts": 1,
+  "filter_events": [],
+  "probes_fired": [],
+  "error": null
+}

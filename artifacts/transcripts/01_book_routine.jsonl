@@ -1,0 +1,6 @@
+{"t":4.282,"speaker":"CLINIC_AGENT","text":"This call may be recorded for quality and training purposes.","interrupted":false}
+{"t":7.684,"speaker":"CLINIC_AGENT","text":"Thank you for calling Pivot Point Orthopedics. Would you like to create a demo patient profile?","interrupted":false}
+{"t":13.083,"speaker":"CLINIC_AGENT","text":"I just need your first and last name to get started.","interrupted":false}
+{"t":16.898,"speaker":"PATIENT_BOT","text":"Hi, I'd like to schedule my annual checkup with my regular doctor. Could you help me with that?","interrupted":false}
+{"t":26.435,"speaker":"CLINIC_AGENT","text":"Let me create your demo patient profile first, then I'll help you schedule your annual checkup with doctor Patel. One moment.","interrupted":false}
+{"t":40.262,"speaker":"CLINIC_AGENT","text":"Your patient profile is set up and your date of birth is July --","interrupted":false}

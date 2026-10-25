@@ -1,0 +1,20 @@
+{
+  "call_number": 13,
+  "run_id": "run-20261023-005133",
+  "scenario_id": "hours_holiday_weekend",
+  "room": "clinic-test-13-hours-holiday-weekend-c29336",
+  "base_name": "13_hours_holiday_weekend",
+  "pilot": false,
+  "outcome": "completed",
+  "end_reason": "No Saturday appointments, got weekday info",
+  "goal_status": "in_progress",
+  "started_at": 1792743303.6216805,
+  "answered_at": 1792743313.9068072,
+  "ended_at": 1792743394.7530193,
+  "duration_s": 80.85,
+  "turns": 4,
+  "dial_attempts": 1,
+  "filter_events": [],
+  "probes_fired": [],
+  "error": null
+}

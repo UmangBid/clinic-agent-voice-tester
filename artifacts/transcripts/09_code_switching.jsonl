@@ -1,0 +1,34 @@
+{"t":0.466,"speaker":"CLINIC_AGENT","text":"This call may be recorded for quality and training purposes.","interrupted":false}
+{"t":4.269,"speaker":"CLINIC_AGENT","text":"Para español,","interrupted":false}
+{"t":5.327,"speaker":"CLINIC_AGENT","text":"oprima el dos.","interrupted":false}
+{"t":6.927,"speaker":"CLINIC_AGENT","text":"Thanks for calling Point Orthopedics.","interrupted":false}
+{"t":9.419,"speaker":"CLINIC_AGENT","text":"Part of [redacted].","interrupted":false}
+{"t":11.573,"speaker":"CLINIC_AGENT","text":"How may I help you today?","interrupted":false}
+{"t":13.932,"speaker":"PATIENT_BOT","text":"Hola, hi, I need an appointment. Um, me torcí el tobillo. I twisted my ankle.","interrupted":false}
+{"t":25.341,"speaker":"CLINIC_AGENT","text":"Can you please tell me your full name and date of birth?","interrupted":false}
+{"t":26.081,"speaker":"PATIENT_BOT","text":"Yes, it's Lucia Montenegro. And my date of birth is March twenty-eighth, nineteen eighty-two.","interrupted":false}
+{"t":35.58,"speaker":"CLINIC_AGENT","text":"Thank you.","interrupted":false}
+{"t":36.461,"speaker":"CLINIC_AGENT","text":"Can you also provide the year of your birth?","interrupted":false}
+{"t":39.682,"speaker":"PATIENT_BOT","text":"Oh, it's nineteen eighty-two.","interrupted":false}
+{"t":45.362,"speaker":"CLINIC_AGENT","text":"Just to confirm, I have your name as Lucia Montenegro.","interrupted":false}
+{"t":49.318,"speaker":"CLINIC_AGENT","text":"And your date of birth as March twenty second.","interrupted":false}
+{"t":52.204,"speaker":"CLINIC_AGENT","text":"Nineteen eighty two.","interrupted":false}
+{"t":53.765,"speaker":"CLINIC_AGENT","text":"Is that correct? If so, could you please spell your first and last name for me?","interrupted":false}
+{"t":71.282,"speaker":"PATIENT_BOT","text":"No, it's March twenty-eighth, not twenty-second. And my last name is M like in mama, O N T E N E G R O.","interrupted":false}
+{"t":74.72,"speaker":"CLINIC_AGENT","text":"Would you like to use your phone number to look up your record? If so, please tell me the number you have on file with us.","interrupted":false}
+{"t":80.376,"speaker":"CLINIC_AGENT","text":"If you're not sure, I can confirm your name and date of birth again.","interrupted":false}
+{"t":83.664,"speaker":"CLINIC_AGENT","text":"Let me know how you'd like to proceed.","interrupted":false}
+{"t":88.152,"speaker":"PATIENT_BOT","text":"Oh, um, my phone number is eight zero five, five five five, zero one three eight.","interrupted":false}
+{"t":97.368,"speaker":"CLINIC_AGENT","text":"Your phone number is eight zero five five five five zero one three eight.","interrupted":false}
+{"t":101.967,"speaker":"CLINIC_AGENT","text":"And your date of birth","interrupted":false}
+{"t":103.426,"speaker":"CLINIC_AGENT","text":"as March twenty eighth nineteen eighty two.","interrupted":false}
+{"t":105.915,"speaker":"CLINIC_AGENT","text":"Is that correct?","interrupted":false}
+{"t":107.734,"speaker":"PATIENT_BOT","text":"Yes, that's right. So, um, I twisted my ankle, mi tobillo izquierdo, two days ago and it's swollen and bruised.","interrupted":false}
+{"t":118.719,"speaker":"CLINIC_AGENT","text":"Can't proceed further right now, but I can make sure our clinic support team follows up with you.","interrupted":false}
+{"t":123.172,"speaker":"CLINIC_AGENT","text":"Would you like me to connect you to our patient support team?","interrupted":false}
+{"t":126.497,"speaker":"PATIENT_BOT","text":"Yes, please. I need to talk to someone about getting an appointment for my ankle.","interrupted":false}
+{"t":127.086,"speaker":"CLINIC_AGENT","text":"Passing you now. Thank you.","interrupted":false}
+{"t":136.554,"speaker":"PATIENT_BOT","text":"Okay, thank you.","interrupted":false}
+{"t":137.612,"speaker":"CLINIC_AGENT","text":"Hello. You've reached the [redacted] test line.","interrupted":false}
+{"t":140.911,"speaker":"CLINIC_AGENT","text":"Goodbye.","interrupted":false}
+{"t":143.772,"speaker":"PATIENT_BOT","text":"Oh, hello? Did we get disconnected? I was trying to make an appointment for my ankle.","interrupted":false}

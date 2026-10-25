@@ -1,0 +1,20 @@
+{
+  "call_number": 10,
+  "run_id": "run-20261023-005133",
+  "scenario_id": "conflicting_dob",
+  "room": "clinic-test-10-conflicting-dob-159d30",
+  "base_name": "10_conflicting_dob",
+  "pilot": false,
+  "outcome": "completed",
+  "end_reason": "transferred to support",
+  "goal_status": "in_progress",
+  "started_at": 1792742804.302757,
+  "answered_at": 1792742814.3826542,
+  "ended_at": 1792742949.8289535,
+  "duration_s": 135.45,
+  "turns": 8,
+  "dial_attempts": 1,
+  "filter_events": [],
+  "probes_fired": [],
+  "error": null
+}

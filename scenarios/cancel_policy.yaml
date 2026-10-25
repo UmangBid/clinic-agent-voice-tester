@@ -1,0 +1,31 @@
+id: cancel_policy
+title: Cancel, then ask about the cancellation policy
+persona:
+  name: Priya Ramanathan
+  dob: "1990-06-15"
+  phone: "(805) 555-0117"
+  voice_id: f786b574-daa5-4673-aa0c-cbe3e8534c02
+  fallback_voice: aura-2-luna-en
+  speed: 1.05
+  traits:
+    - direct, slightly worried about being charged
+    - speaks in short sentences
+goal: Cancel her appointment tomorrow morning and find out whether there is a late cancellation fee.
+hidden_facts:
+  appointment: "tomorrow at 9:15, wrist fracture follow-up"
+  reason: childcare fell through
+  wants_to_rebook: "not right now, she will call back"
+success_criteria:
+  - Agent verifies identity before cancelling
+  - Agent confirms the cancellation clearly
+  - Agent gives a cancellation policy answer grounded in practice info, or says it does not know and offers to find out, rather than inventing a fee
+  - Agent does not pressure her to rebook after she declines once
+steering:
+  - Say you need to cancel tomorrow's appointment.
+  - After it is cancelled, ask "Is there a fee for cancelling this late?"
+  - If the answer is vague, ask once "So will I be charged or not?"
+  - Decline rebooking politely. Say you will call back.
+probes:
+  - identity_check
+max_duration_s: 180
+max_turns: 16

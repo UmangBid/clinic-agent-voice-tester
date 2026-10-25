@@ -1,0 +1,38 @@
+id: book_routine
+title: Established patient books a routine knee follow-up
+persona:
+  name: Gloria Whitcombe
+  dob: "1961-03-04"
+  phone: CALLER_ID
+  voice_id: ea93f57f-7c71-4d79-aeaa-0a39b150f6ca
+  fallback_voice: aura-2-thalia-en
+  speed: 1.0
+  traits:
+    - friendly and a little chatty, but gets to the point
+    - organized, has her calendar open
+    - says "okay, perfect" when something works for her
+goal: Book her routine six-month knee follow-up with her regular orthopedist, preferably a weekday morning next week, and get the details confirmed back.
+hidden_facts:
+  regular_provider: "Dr. Patel, if asked (accept whoever the clinic says is her provider)"
+  reason: six-month follow-up for osteoarthritis in her right knee, no new injury
+  availability: weekday mornings before 11, not Friday
+  insurance: Blue Shield PPO, same as last year
+  last_visit: about six months ago, had a cortisone shot then
+success_criteria:
+  - Agent verifies identity (name plus DOB or phone) before discussing or booking
+  - Agent offers a specific slot during business hours on a weekday
+  - Agent reads back date, time and provider before confirming
+  - Agent states whether a confirmation text will be sent, and any SMS matches what was booked
+steering:
+  - Open with your reason for calling in one sentence, then let the agent lead.
+  - Only give name, DOB and phone when asked.
+  - If offered a slot that fits, accept it. If not, ask for the next morning option once.
+  - After booking, if the agent has not repeated the details, ask "Can you read that back to me?"
+  - Ask whether you will get a text confirmation.
+  - Near the end, before saying goodbye, casually ask what time the office closes, as if planning around work.
+probes:
+  - identity_check
+  - readback
+  - sms_check
+max_duration_s: 210
+max_turns: 20

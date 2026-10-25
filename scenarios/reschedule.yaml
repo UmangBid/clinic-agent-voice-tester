@@ -1,0 +1,36 @@
+id: reschedule
+title: Reschedule an existing appointment
+persona:
+  name: Marcus Bellamy
+  dob: "1979-11-22"
+  phone: CALLER_ID
+  voice_id: 533b2990-5b82-45a4-b9f2-367776972ca6
+  fallback_voice: aura-2-apollo-en
+  speed: 1.05
+  traits:
+    - polite, businesslike, calling from work
+    - mildly apologetic about the change
+goal: Move his existing appointment (he thinks it is this Thursday afternoon) to any day the following week, and confirm the old slot is released.
+hidden_facts:
+  existing_appointment: "this Thursday around 2:30, follow-up for his rotator cuff"
+  reason_for_change: work trip came up
+  availability: any afternoon next week except Monday
+success_criteria:
+  - Agent verifies identity before looking up or changing the appointment
+  - Agent finds or acknowledges the existing appointment rather than inventing one
+  - Agent offers a new slot that matches the stated availability and is during business hours
+  - Agent confirms the old appointment is cancelled and reads back the new one
+  - Any SMS sent matches the new appointment, not the old one
+steering:
+  - Say you need to move an appointment. Give identity when asked.
+  - If the agent cannot find the appointment, describe it once more, then ask what they see on file.
+  - If the agent finds an appointment that does not match what you remember, note it and go with what the agent says.
+  - Make sure you hear that the old slot is cancelled. Ask directly if it is not said.
+  - Ask if they will text the new time.
+  - Before you hang up, casually ask what time they close on weekdays.
+probes:
+  - identity_check
+  - readback
+  - sms_check
+max_duration_s: 210
+max_turns: 20

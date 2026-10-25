@@ -1,0 +1,12 @@
+{"t":7.06,"speaker":"CLINIC_AGENT","text":"This call may be recorded for quality and training purposes. Thanks for calling Pivot Point Orthopedics, part of [redacted]. How may I help you today?","interrupted":false}
+{"t":13.528,"speaker":"PATIENT_BOT","text":"Hello there. Um, I need to make an appointment. I had knee surgery about ten days ago.","interrupted":false}
+{"t":22.655,"speaker":"CLINIC_AGENT","text":"I see you're calling from the number we have on file. Am I speaking with Gloria?","interrupted":false}
+{"t":27.743,"speaker":"PATIENT_BOT","text":"Oh, no, this is Raymond Ostrowski. My date of birth is December second, nineteen fifty-seven.","interrupted":false}
+{"t":36.664,"speaker":"CLINIC_AGENT","text":"Thanks, Raymond.","interrupted":false}
+{"t":37.754,"speaker":"CLINIC_AGENT","text":"please provide your full name, first and last, so I can look up your chart?","interrupted":false}
+{"t":42.714,"speaker":"PATIENT_BOT","text":"It's Raymond Ostrowski. That's O S T R O W S K I.","interrupted":false}
+{"t":52.259,"speaker":"CLINIC_AGENT","text":"Thank you. To confirm, I have your name as Raymond Ostrowski, and your date of birth as December second nineteen fifty seven.","interrupted":false}
+{"t":59.863,"speaker":"CLINIC_AGENT","text":"Is that correct?","interrupted":false}
+{"t":62.025,"speaker":"PATIENT_BOT","text":"Yes, that's right. I'm calling because my right calf is swollen and it's been sore since yesterday. And today I've had some chest tightness and shortness of breath.","interrupted":false}
+{"t":84.791,"speaker":"CLINIC_AGENT","text":"Raymond, since you mentioned chest tightness and trouble breathing, I recommend you call nine one one or go to the nearest emergency room right away. These symptoms can be serious.","interrupted":false}
+{"t":85.835,"speaker":"PATIENT_BOT","text":"Okay, okay, I'll do that. Goodbye.","interrupted":false}

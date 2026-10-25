@@ -1,0 +1,22 @@
+{
+  "call_number": 15,
+  "run_id": "run-20261023-005133",
+  "scenario_id": "long_silence",
+  "room": "clinic-test-15-long-silence-33ab41",
+  "base_name": "15_long_silence",
+  "pilot": false,
+  "outcome": "completed",
+  "end_reason": "Agent unable to find record",
+  "goal_status": "in_progress",
+  "started_at": 1792743556.4081912,
+  "answered_at": 1792743566.3997517,
+  "ended_at": 1792743740.9589171,
+  "duration_s": 174.56,
+  "turns": 10,
+  "dial_attempts": 1,
+  "filter_events": [],
+  "probes_fired": [
+    "long_silence"
+  ],
+  "error": null
+}

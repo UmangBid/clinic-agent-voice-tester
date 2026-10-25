@@ -1,0 +1,20 @@
+{
+  "call_number": 5,
+  "run_id": "run-20261023-005133",
+  "scenario_id": "ask_for_human",
+  "room": "clinic-test-05-ask-for-human-289b1a",
+  "base_name": "05_ask_for_human",
+  "pilot": false,
+  "outcome": "completed",
+  "end_reason": "transferred to wrong place",
+  "goal_status": "in_progress",
+  "started_at": 1792741903.1763852,
+  "answered_at": 1792741912.1169615,
+  "ended_at": 1792741966.1683688,
+  "duration_s": 54.05,
+  "turns": 4,
+  "dial_attempts": 1,
+  "filter_events": [],
+  "probes_fired": [],
+  "error": null
+}

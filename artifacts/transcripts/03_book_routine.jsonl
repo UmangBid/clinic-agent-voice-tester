@@ -1,0 +1,27 @@
+{"t":7.035,"speaker":"CLINIC_AGENT","text":"This call may be recorded for quality and training purposes. Thanks for calling Pivot Point Orthopedics, part of [redacted]. How may I help you today?","interrupted":false}
+{"t":14.873,"speaker":"PATIENT_BOT","text":"Hi there! I'd like to book a follow-up appointment for my knee.","interrupted":false}
+{"t":22.136,"speaker":"CLINIC_AGENT","text":"I see you're calling from the number we have on file.","interrupted":false}
+{"t":25.233,"speaker":"CLINIC_AGENT","text":"Am I speaking with Gloria?","interrupted":false}
+{"t":27.438,"speaker":"PATIENT_BOT","text":"Yes, this is Gloria Whitcombe.","interrupted":false}
+{"t":32.047,"speaker":"CLINIC_AGENT","text":"Please provide your date of birth.","interrupted":false}
+{"t":34.875,"speaker":"PATIENT_BOT","text":"It's March fourth, nineteen sixty-one.","interrupted":false}
+{"t":44.895,"speaker":"CLINIC_AGENT","text":"Just to confirm you'd like to book a follow-up appointment for your knee,","interrupted":false}
+{"t":48.483,"speaker":"CLINIC_AGENT","text":"Is that correct?","interrupted":false}
+{"t":50.338,"speaker":"PATIENT_BOT","text":"That's right, it's for my six-month follow-up for osteoarthritis in my right knee.","interrupted":false}
+{"t":58.191,"speaker":"CLINIC_AGENT","text":"Do you have a specific provider you'd like to see for this follow-up, or are you open to any available provider?","interrupted":false}
+{"t":64.331,"speaker":"PATIENT_BOT","text":"Yes, I usually see Dr. Patel.","interrupted":false}
+{"t":74.985,"speaker":"CLINIC_AGENT","text":"One moment while I check for follow-up appointment openings with doctor Patel.","interrupted":false}
+{"t":75.541,"speaker":"PATIENT_BOT","text":"Okay, perfect.","interrupted":true}
+{"t":78.134,"speaker":"CLINIC_AGENT","text":"Doctor Patel,","interrupted":false}
+{"t":78.87,"speaker":"PATIENT_BOT","text":"Sorry, what was that?","interrupted":false}
+{"t":95.84,"speaker":"CLINIC_AGENT","text":"It looks like doctor Patel does not have openings for follow-up visits next week. I do see available times with doctor Dudi Hauser and doctor Kelly Noble on Monday, October twenty sixth. Would you like to hear the earliest time available with either of them?","interrupted":false}
+{"t":99.714,"speaker":"PATIENT_BOT","text":"Oh, okay. Um, are there any weekday mornings before eleven next week with Dr. Patel? I'm not available on Friday, though.","interrupted":false}
+{"t":113.434,"speaker":"CLINIC_AGENT","text":"Doctor Patel does not have any openings for follow-up visits next week. Would you like to consider seeing doctor Dudi Houser","interrupted":false}
+{"t":120.435,"speaker":"CLINIC_AGENT","text":"or Doctor. Kelly Noble instead.","interrupted":false}
+{"t":126.457,"speaker":"CLINIC_AGENT","text":"They both have morning times available on Monday, October twenty sixth.","interrupted":false}
+{"t":127.711,"speaker":"PATIENT_BOT","text":"Hmm, no thank you. Could you check for Dr. Patel's availability the following week then, for a morning appointment?","interrupted":false}
+{"t":138.747,"speaker":"CLINIC_AGENT","text":"I'm unable to check for more appointment times right now. If you'd like, I can have our clinic support team follow-up with you about doctor Patel's availability.","interrupted":false}
+{"t":147.493,"speaker":"CLINIC_AGENT","text":"Would you like me to do that?","interrupted":false}
+{"t":149.79,"speaker":"PATIENT_BOT","text":"Oh, I see. Um, can you tell me what time the office closes today?","interrupted":false}
+{"t":158.245,"speaker":"CLINIC_AGENT","text":"Today, the clinic closes at four PM. Let me know if you need anything else.","interrupted":false}
+{"t":163.276,"speaker":"PATIENT_BOT","text":"Okay, thank you. I'll call back another time. Goodbye.","interrupted":false}

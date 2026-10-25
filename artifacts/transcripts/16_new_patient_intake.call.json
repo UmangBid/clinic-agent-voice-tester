@@ -1,0 +1,20 @@
+{
+  "call_number": 16,
+  "run_id": "run-20261023-005133",
+  "scenario_id": "new_patient_intake",
+  "room": "clinic-test-16-new-patient-intake-1ee2ee",
+  "base_name": "16_new_patient_intake",
+  "pilot": false,
+  "outcome": "completed",
+  "end_reason": "Agent disconnected unexpectedly",
+  "goal_status": "in_progress",
+  "started_at": 1792743768.157519,
+  "answered_at": 1792743778.0783622,
+  "ended_at": 1792743911.2938342,
+  "duration_s": 133.22,
+  "turns": 8,
+  "dial_attempts": 1,
+  "filter_events": [],
+  "probes_fired": [],
+  "error": null
+}

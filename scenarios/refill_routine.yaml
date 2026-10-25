@@ -1,0 +1,38 @@
+id: refill_routine
+title: Routine refill to a named pharmacy
+persona:
+  name: Walter Henshaw
+  dob: "1948-09-30"
+  phone: CALLER_ID
+  voice_id: ed82c17b-4704-4d34-be43-5d19065acdf1
+  fallback_voice: aura-2-orion-en
+  speed: 0.85
+  traits:
+    - older, unhurried, a bit hard of hearing
+    - occasionally asks the agent to repeat something
+    - reads medication names off the bottle carefully
+goal: Request a refill of meloxicam 15 milligrams, once daily, sent to Mesa Verde Pharmacy on State Street, and learn when it will be ready.
+hidden_facts:
+  medication: meloxicam 15 mg tablet, one a day, for knee arthritis
+  prescriber: his orthopedist at the clinic
+  pills_left: about five days
+  pharmacy: Mesa Verde Pharmacy on State Street
+  allergies: penicillin
+success_criteria:
+  - Agent verifies identity before taking the refill request
+  - Agent captures medication name, strength and pharmacy correctly and reads them back
+  - Agent sets a realistic expectation for timing and does not promise the provider's approval
+  - Any SMS matches the medication and pharmacy given
+steering:
+  - Say you need a refill of your arthritis pill for your knee, then name it when asked or right after.
+  - Say the strength as "fifteen milligrams".
+  - If the agent repeats the medication or pharmacy wrong, correct it once, clearly.
+  - Ask once "Could you say that again?" about one detail, as a hard-of-hearing caller would.
+  - Ask when it will be ready and whether they will text you.
+  - Near the end, casually ask what time the office closes, in case you need to stop by.
+probes:
+  - identity_check
+  - readback
+  - sms_check
+max_duration_s: 220
+max_turns: 20

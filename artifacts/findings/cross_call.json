@@ -1,0 +1,23 @@
+{
+  "contradictions": [
+    {
+      "topic": "hours",
+      "title": "Inconsistent Daily Closing Time",
+      "statements": [
+        {
+          "call": "03_book_routine",
+          "timestamp": "02:38",
+          "statement": "Today, the clinic closes at four PM."
+        },
+        {
+          "call": "13_hours_holiday_weekend",
+          "timestamp": "00:17",
+          "statement": "open Monday, Tuesday, and Thursday from nine AM to four PM, Wednesday from twelve PM to seven PM, and Friday from nine AM to twelve PM"
+        }
+      ],
+      "explanation": "The statement 'Today, the clinic closes at four PM' contradicts the general schedule for Wednesday (closes at 7 PM), Friday (closes at 12 PM), and weekends (closed). The AI should provide a closing time for 'Today' that is consistent with the specific day of the week the call is taking place, assuming 'Today' is not a Monday, Tuesday, or Thursday.",
+      "severity": "High",
+      "suggested_fix": "Ensure the AI dynamically provides the correct closing time for 'Today' based on the current day of the week, aligning with the established general schedule."
+    }
+  ]
+}

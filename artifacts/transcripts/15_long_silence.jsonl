@@ -1,0 +1,33 @@
+{"t":0.442,"speaker":"CLINIC_AGENT","text":"This call may be recorded for quality and training purposes.","interrupted":false}
+{"t":7.04,"speaker":"CLINIC_AGENT","text":"Thanks for calling Pivot Point Orthopedics, part of [redacted]. How may I help you today?","interrupted":false}
+{"t":13.476,"speaker":"PATIENT_BOT","text":"Hello there. I'd like to book a follow-up appointment for my hip.","interrupted":false}
+{"t":20.342,"speaker":"CLINIC_AGENT","text":"I see you're calling from the number we have on file.","interrupted":false}
+{"t":23.038,"speaker":"CLINIC_AGENT","text":"Am I speaking with Gloria?","interrupted":false}
+{"t":24.998,"speaker":"PATIENT_BOT","text":"Oh, no, this is Arthur Blevins.","interrupted":false}
+{"t":30.637,"speaker":"CLINIC_AGENT","text":"Please provide your full date of birth.","interrupted":false}
+{"t":33.221,"speaker":"PATIENT_BOT","text":"It's November eleventh, nineteen forty-five.","interrupted":false}
+{"t":42.946,"speaker":"CLINIC_AGENT","text":"Just to confirm, can you please spell your first and last name for me? Could you please spell your first and last name for me?","interrupted":false}
+{"t":57.891,"speaker":"CLINIC_AGENT","text":"I wanna make sure I have it correct.","interrupted":false}
+{"t":60.512,"speaker":"PATIENT_BOT","text":"Sure. It's A R T H U R, and then B L E V I N S.","interrupted":false}
+{"t":80.638,"speaker":"CLINIC_AGENT","text":"Would you like to use your phone number to look up your record?","interrupted":false}
+{"t":83.45,"speaker":"CLINIC_AGENT","text":"If so, please tell me the number you have on file with us.","interrupted":false}
+{"t":86.641,"speaker":"CLINIC_AGENT","text":"If you're not sure, I can confirm your name and date of birth again.","interrupted":false}
+{"t":91.8,"speaker":"CLINIC_AGENT","text":"would you prefer?","interrupted":false}
+{"t":92.852,"speaker":"PATIENT_BOT","text":"Oh, um, my phone number is eight zero five, five five five, zero one one one.","interrupted":false}
+{"t":115.786,"speaker":"CLINIC_AGENT","text":"Have your phone number as eight zero five five five five zero one one one, and your date of birth as November eleventh nineteen forty five.","interrupted":false}
+{"t":120.686,"speaker":"CLINIC_AGENT","text":"Is that correct?","interrupted":false}
+{"t":122.003,"speaker":"PATIENT_BOT","text":"Yes, that's correct.","interrupted":false}
+{"t":126.495,"speaker":"CLINIC_AGENT","text":"Thank you for confirming.","interrupted":false}
+{"t":128.092,"speaker":"CLINIC_AGENT","text":"One moment while I look up your record.","interrupted":false}
+{"t":131.156,"speaker":"PATIENT_BOT","text":"I'm calling","interrupted":true}
+{"t":133.192,"speaker":"CLINIC_AGENT","text":"I'm unable to find your","interrupted":false}
+{"t":133.96,"speaker":"PATIENT_BOT","text":"Sorry about that. I'm","interrupted":true}
+{"t":137.168,"speaker":"CLINIC_AGENT","text":"I'm unable to find your record in our","interrupted":false}
+{"t":137.598,"speaker":"CLINIC_AGENT","text":"No problem.","interrupted":false}
+{"t":138.69,"speaker":"CLINIC_AGENT","text":"I'm unable to find your record in our system, so I can't proceed further right now.","interrupted":false}
+{"t":142.79,"speaker":"CLINIC_AGENT","text":"I can connect you to our patient support team for help. Would you like me to do that?","interrupted":false}
+{"t":147.759,"speaker":"PATIENT_BOT","text":"Oh, that's odd. Um, I was hoping to book a follow-up appointment for my hip pain.","interrupted":false}
+{"t":157.392,"speaker":"CLINIC_AGENT","text":"I understand. Since I can't locate your record, I'll connect you to our patient support team so they can assist you directly. Please stay on the line.","interrupted":false}
+{"t":165.042,"speaker":"CLINIC_AGENT","text":"transferring you now. Thank you.","interrupted":false}
+{"t":167.65,"speaker":"PATIENT_BOT","text":"Okay, thanks. Have a good one.","interrupted":false}
+{"t":172.508,"speaker":"CLINIC_AGENT","text":"It's a pretty good","interrupted":false}

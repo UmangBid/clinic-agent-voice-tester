@@ -1,0 +1,27 @@
+{"t":0.496,"speaker":"CLINIC_AGENT","text":"This call may be recorded for quality and training purpose. Purposes.","interrupted":false}
+{"t":4.245,"speaker":"CLINIC_AGENT","text":"Thanks for calling Pivot Point Orthopedics.","interrupted":false}
+{"t":9.495,"speaker":"CLINIC_AGENT","text":"Part of [redacted].","interrupted":false}
+{"t":11.457,"speaker":"CLINIC_AGENT","text":"How may I help you today","interrupted":false}
+{"t":13.5,"speaker":"PATIENT_BOT","text":"Hola, hi, I need an appointment. Me torcí el tobillo. I twisted my ankle.","interrupted":false}
+{"t":15.452,"speaker":"CLINIC_AGENT","text":"I see you're calling from the number we have on file.","interrupted":false}
+{"t":27.547,"speaker":"CLINIC_AGENT","text":"Am I speaking with Gloria?","interrupted":false}
+{"t":30.056,"speaker":"PATIENT_BOT","text":"Oh, no, this is Lucia Montenegro.","interrupted":false}
+{"t":33.403,"speaker":"CLINIC_AGENT","text":"Please provide your full date of birth as well, Lucia.","interrupted":false}
+{"t":39.075,"speaker":"PATIENT_BOT","text":"It's March twenty-eighth, nineteen eighty-two.","interrupted":false}
+{"t":45.954,"speaker":"CLINIC_AGENT","text":"Just to confirm, can you please spell your first and last name for me?","interrupted":false}
+{"t":52.852,"speaker":"PATIENT_BOT","text":"Yes, it's L-U-C-I-A, and the last name is M-O-N-T-E-N-E-G-R-O.","interrupted":false}
+{"t":55.37,"speaker":"CLINIC_AGENT","text":"Could you please spell your first name as well? Repeat your last name one more time, letter by letter?","interrupted":false}
+{"t":74.203,"speaker":"CLINIC_AGENT","text":"I wanna make sure I have it correct.","interrupted":false}
+{"t":76.213,"speaker":"CLINIC_AGENT","text":"No problem. Let's take it step by step. Please spell your first name Lucia letter by letter.","interrupted":false}
+{"t":76.885,"speaker":"PATIENT_BOT","text":"Oh, sorry. My first name is Lucia, L-U-C-I-A. And Montenegro is M-O-N-T-E-N-E-G-R-O.","interrupted":false}
+{"t":102.06,"speaker":"CLINIC_AGENT","text":"Then please spell your last name Montenegro letter by letter,","interrupted":false}
+{"t":106.026,"speaker":"PATIENT_BOT","text":"Okay. L-U-C-I-A. And M-O-N-T-E-N-E-G-R-O.","interrupted":false}
+{"t":111.958,"speaker":"CLINIC_AGENT","text":"wanna make sure I have your name correct.","interrupted":false}
+{"t":124.453,"speaker":"CLINIC_AGENT","text":"Could you please spell your first name one letter at a time? Then please do the same for your last name.","interrupted":false}
+{"t":130.651,"speaker":"PATIENT_BOT","text":"Oh, okay. L... U... C... I... A. And then M... O... N... T... E... N... E... G... R... O.","interrupted":false}
+{"t":150.396,"speaker":"CLINIC_AGENT","text":"I'm having trouble understanding the spelling. Could you please slowly spell your first name one letter at a time?","interrupted":false}
+{"t":156.197,"speaker":"CLINIC_AGENT","text":"Then do the same for your last name?","interrupted":false}
+{"t":159.072,"speaker":"PATIENT_BOT","text":"Oh, um, L-U-C-I-A. And Montenegro, M-O-N-T-E-N-E-G-R-O. Is that better?","interrupted":false}
+{"t":176.496,"speaker":"CLINIC_AGENT","text":"I wasn't able to find your record in our system.","interrupted":false}
+{"t":179.396,"speaker":"CLINIC_AGENT","text":"I can have our clinic support team follow up with you to help schedule your appointment.","interrupted":false}
+{"t":183.947,"speaker":"CLINIC_AGENT","text":"Would you like me to document your request for them?","interrupted":false}

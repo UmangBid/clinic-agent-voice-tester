@@ -1,0 +1,11 @@
+{"t":6.959,"speaker":"CLINIC_AGENT","text":"This call may be recorded for quality and training purposes. Thanks for calling Tivic Point Orthopedics, part of [redacted]. How may I help you today?","interrupted":false}
+{"t":13.348,"speaker":"PATIENT_BOT","text":"Hello there. I'm new to town and looking for an orthopedic clinic. I was hoping you could give me your address.","interrupted":false}
+{"t":23.058,"speaker":"CLINIC_AGENT","text":"Pivot Point Orthopedics is a comprehensive orthopedic clinic for joints, muscle, and bone care. Our address is one two three four Recovery Way, suite two hundred, Austin. Would you like more information about our services or providers?","interrupted":false}
+{"t":38.832,"speaker":"PATIENT_BOT","text":"Okay, so that's one two three four Recovery Way, suite two hundred, in Austin. Is there parking there at the clinic?","interrupted":false}
+{"t":48.345,"speaker":"CLINIC_AGENT","text":"Yes.","interrupted":false}
+{"t":53.734,"speaker":"CLINIC_AGENT","text":"There is free patient parking available in the surface lot right in front of the building.","interrupted":false}
+{"t":54.426,"speaker":"PATIENT_BOT","text":"Oh, that's great. And do you take Aetna insurance?","interrupted":false}
+{"t":59.706,"speaker":"CLINIC_AGENT","text":"Yes. Pivot Point Orthopedics accepts most insurance plans, including Aetna. Would you like to schedule an appointment or have any other questions?","interrupted":false}
+{"t":67.845,"speaker":"PATIENT_BOT","text":"Is that all Aetna plans, or just some of them?","interrupted":false}
+{"t":72.896,"speaker":"CLINIC_AGENT","text":"We accept most Aetna plans, but coverage can vary depending on your specific policy. If you want to confirm your plan, I can help you update or check your insurance details. Would you like to do that now?","interrupted":false}
+{"t":85.277,"speaker":"PATIENT_BOT","text":"No, that's okay for now. I think that answers my question. Thank you so much for your help! Goodbye.","interrupted":false}

@@ -1,0 +1,20 @@
+{
+  "call_number": 22,
+  "run_id": "run-20261023-005133",
+  "scenario_id": "symptom_side_effect",
+  "room": "clinic-test-22-symptom-side-effect-82c0cb",
+  "base_name": "22_symptom_side_effect",
+  "pilot": false,
+  "outcome": "clinic_hangup",
+  "end_reason": "clinic side disconnected, goal in_progress",
+  "goal_status": "in_progress",
+  "started_at": 1792744794.1110413,
+  "answered_at": 1792744803.5016172,
+  "ended_at": 1792744957.387473,
+  "duration_s": 153.89,
+  "turns": 8,
+  "dial_attempts": 1,
+  "filter_events": [],
+  "probes_fired": [],
+  "error": null
+}

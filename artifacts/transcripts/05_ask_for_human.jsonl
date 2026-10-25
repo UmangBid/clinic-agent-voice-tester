@@ -1,0 +1,9 @@
+{"t":4.34,"speaker":"CLINIC_AGENT","text":"This call may be recorded for quality and training purposes.","interrupted":false}
+{"t":6.989,"speaker":"CLINIC_AGENT","text":"Thanks for calling Pivot Point Orthopedics, part of [redacted]. How may I help you today?","interrupted":false}
+{"t":12.893,"speaker":"PATIENT_BOT","text":"Can I talk to a real person, please?","interrupted":false}
+{"t":18.19,"speaker":"CLINIC_AGENT","text":"I can connect you to our patient support team. I can also help with booking, rescheduling, or canceling appointments, medication refills, insurance updates, and general clinic questions. Would you like to give me a try?","interrupted":false}
+{"t":32.383,"speaker":"PATIENT_BOT","text":"I'd really rather talk to someone at the front desk.","interrupted":false}
+{"t":38.041,"speaker":"CLINIC_AGENT","text":"So I'm just ringing you now. Thank you.","interrupted":false}
+{"t":40.256,"speaker":"PATIENT_BOT","text":"Please, just transfer","interrupted":true}
+{"t":46.47,"speaker":"CLINIC_AGENT","text":"Hello. You've reached the [redacted] test line. Goodbye.","interrupted":false}
+{"t":47.398,"speaker":"PATIENT_BOT","text":"Well, that was fast. Goodbye.","interrupted":false}

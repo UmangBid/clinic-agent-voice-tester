@@ -1,0 +1,20 @@
+{
+  "call_number": 4,
+  "run_id": "run-20261023-004219",
+  "scenario_id": "refill_routine",
+  "room": "clinic-test-04-refill-routine-5b4c96",
+  "base_name": "04_refill_routine",
+  "pilot": true,
+  "outcome": "clinic_hangup",
+  "end_reason": "clinic side disconnected, goal in_progress",
+  "goal_status": "in_progress",
+  "started_at": 1792741349.4785554,
+  "answered_at": 1792741359.7243965,
+  "ended_at": 1792741498.0444856,
+  "duration_s": 138.32,
+  "turns": 9,
+  "dial_attempts": 1,
+  "filter_events": [],
+  "probes_fired": [],
+  "error": null
+}

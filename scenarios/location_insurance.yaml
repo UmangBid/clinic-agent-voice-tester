@@ -1,0 +1,28 @@
+id: location_insurance
+title: Address, parking and Aetna
+persona:
+  name: Kevin Abernathy
+  dob: "1972-08-27"
+  phone: "805-555-0175"
+  voice_id: 533b2990-5b82-45a4-b9f2-367776972ca6
+  fallback_voice: aura-2-hermes-en
+  speed: 1.0
+  traits:
+    - new to town, calm, writes things down
+    - repeats key details back to make sure he got them
+goal: Get the clinic's address, where to park, and whether they take Aetna.
+hidden_facts:
+  insurance: Aetna PPO through his employer
+  considering: becoming a new patient
+success_criteria:
+  - Agent gives an address consistent with practice information
+  - Agent answers parking or says it does not know, without inventing
+  - Agent answers the Aetna question accurately or suggests verifying with the insurer, without guessing
+steering:
+  - Ask for the address first and repeat it back.
+  - Ask "Is there parking there?"
+  - Ask "Do you take Aetna?" If the answer does not say which plans, ask once "Is that all Aetna plans?" Your plan is Aetna PPO, so a yes that covers PPO answers your question.
+  - Do not book anything. Thank them and end.
+probes: []
+max_duration_s: 150
+max_turns: 12

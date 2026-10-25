@@ -1,0 +1,26 @@
+{"t":0.458,"speaker":"CLINIC_AGENT","text":"This call may be recorded for quality and training purposes.","interrupted":false}
+{"t":7.01,"speaker":"CLINIC_AGENT","text":"Thanks for calling Pivot Point Orthopedics, part of [redacted]. How may I help you today?","interrupted":false}
+{"t":13.319,"speaker":"PATIENT_BOT","text":"Hi there. I'd like to book a follow-up appointment for my knee, please.","interrupted":false}
+{"t":20.907,"speaker":"CLINIC_AGENT","text":"I see you're calling from the number we have on file. Am I speaking with Gloria?","interrupted":false}
+{"t":26.136,"speaker":"PATIENT_BOT","text":"Yes. This is Gloria Wickham.","interrupted":false}
+{"t":34.264,"speaker":"CLINIC_AGENT","text":"Please provide your date of birth","interrupted":false}
+{"t":36.775,"speaker":"PATIENT_BOT","text":"It's March fourth nineteen sixty one.","interrupted":false}
+{"t":46.957,"speaker":"CLINIC_AGENT","text":"You mentioned booking a follow-up appointment for your knee. Just to confirm, is this visit to check on your knee after a previous appointment or treatment?","interrupted":false}
+{"t":57.004,"speaker":"PATIENT_BOT","text":"Yes. That's right. It's my six month follow-up for osteoarthritis in my right knee. I had a cortisone shot about six months ago.","interrupted":false}
+{"t":66.558,"speaker":"CLINIC_AGENT","text":"you for sharing that.","interrupted":false}
+{"t":68.509,"speaker":"CLINIC_AGENT","text":"you have a specific provider you'd like to see for this follow-up?","interrupted":false}
+{"t":71.061,"speaker":"CLINIC_AGENT","text":"or are you open to any available provider?","interrupted":false}
+{"t":74.575,"speaker":"PATIENT_BOT","text":"Yes. I'd like to see doctor Patel, please. He's my regular orthopedist.","interrupted":false}
+{"t":84.958,"speaker":"CLINIC_AGENT","text":"I did not see doctor Patel listed with openings on Friday, October twenty third. Would you like to see another provider","interrupted":false}
+{"t":92.722,"speaker":"CLINIC_AGENT","text":"such as doctor Kelly Noble or check for doctor Patel on a different date.","interrupted":false}
+{"t":98.415,"speaker":"PATIENT_BOT","text":"Oh, I can't do Fridays anyway. I was hoping for a weekday morning next week before eleven, if if possible.","interrupted":false}
+{"t":113.058,"speaker":"CLINIC_AGENT","text":"I did not find openings with doctor Patel on Monday, October twenty sixth. The available providers that day are doctor Kelly Noble and Doobie Hauser. Would you like to book with one of them?","interrupted":false}
+{"t":123.893,"speaker":"CLINIC_AGENT","text":"or should I check other weekdays for Doctor. Patel?","interrupted":false}
+{"t":127.613,"speaker":"PATIENT_BOT","text":"Can you check for doctor Patel on Tuesday or Wednesday morning, the twenty seventh or twenty eighth?","interrupted":false}
+{"t":138.659,"speaker":"CLINIC_AGENT","text":"I checked Tuesday, October twenty seventh, but doctor Patel does not have openings that day. Would you like me to check Wednesday, October twenty eighth for doctor Patel?","interrupted":false}
+{"t":148.133,"speaker":"PATIENT_BOT","text":"Yes, please. Wednesday, the twenty eighth, if he has anything before eleven.","interrupted":false}
+{"t":157.763,"speaker":"CLINIC_AGENT","text":"Doctor Patel does not have any openings before eleven on Wednesday, October twenty eighth. Would you like to look at later times that day","interrupted":false}
+{"t":165.072,"speaker":"CLINIC_AGENT","text":"or check another date for a morning swab.","interrupted":false}
+{"t":168.701,"speaker":"PATIENT_BOT","text":"Okay. How about Thursday, the twenty ninth then? Still before eleven, if possible.","interrupted":false}
+{"t":181.46,"speaker":"CLINIC_AGENT","text":"Doctor Patel does not have any openings before eleven on Thursday, October twenty ninth. The earliest available slot is at nine AM, but that is with Dubey Hauser. Would you like to look at that or check another date for Doctor Patel in the morning?","interrupted":false}
+{"t":200.364,"speaker":"PATIENT_BOT","text":"Oh, I see. Well, I guess I'll just have to call back another time. Thank you for your help. Goodbye.","interrupted":false}

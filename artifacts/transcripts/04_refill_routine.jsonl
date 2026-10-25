@@ -1,0 +1,28 @@
+{"t":0.479,"speaker":"CLINIC_AGENT","text":"This call may be recorded for quality and training purposes.","interrupted":false}
+{"t":6.969,"speaker":"CLINIC_AGENT","text":"Thanks for calling Pivot Point Orthopedics, part of [redacted]. How may I help you today?","interrupted":false}
+{"t":13.881,"speaker":"PATIENT_BOT","text":"Yes, hello. I need a refill of my arthritis pill for my knee.","interrupted":false}
+{"t":22.017,"speaker":"CLINIC_AGENT","text":"I see you're calling from the number we have on file.","interrupted":false}
+{"t":24.886,"speaker":"CLINIC_AGENT","text":"Am I speaking with Gloria","interrupted":false}
+{"t":27.049,"speaker":"PATIENT_BOT","text":"No, this is Walter Henshaw. That's H E N S H A W.","interrupted":false}
+{"t":40.678,"speaker":"CLINIC_AGENT","text":"Please provide your full date of birth as well.","interrupted":false}
+{"t":43.764,"speaker":"PATIENT_BOT","text":"September thirtieth, nineteen forty-eight.","interrupted":false}
+{"t":53.067,"speaker":"CLINIC_AGENT","text":"Just to confirm,","interrupted":false}
+{"t":54.325,"speaker":"CLINIC_AGENT","text":"I have your name as Walter Henshaw.","interrupted":false}
+{"t":56.421,"speaker":"CLINIC_AGENT","text":"your date of birth as September thirtieth nineteen forty eight.","interrupted":false}
+{"t":59.676,"speaker":"CLINIC_AGENT","text":"Is that correct?","interrupted":false}
+{"t":61.285,"speaker":"PATIENT_BOT","text":"Yes, that's right.","interrupted":false}
+{"t":66.922,"speaker":"CLINIC_AGENT","text":"Would you like to use your phone number to help look up your record?","interrupted":false}
+{"t":70.263,"speaker":"CLINIC_AGENT","text":"If so, please tell me the number you have on file with us.","interrupted":false}
+{"t":75.665,"speaker":"CLINIC_AGENT","text":"If you're not sure, just let me know.","interrupted":false}
+{"t":76.344,"speaker":"PATIENT_BOT","text":"My phone number is eight zero five, nine nine eight, seven nine one zero.","interrupted":false}
+{"t":84.819,"speaker":"CLINIC_AGENT","text":"I have your phone number as eight zero five nine nine eight seven nine one zero","interrupted":false}
+{"t":90.567,"speaker":"PATIENT_BOT","text":"That's correct.","interrupted":true}
+{"t":90.668,"speaker":"CLINIC_AGENT","text":"And your date of birth as September thirtieth nineteen forty eight.","interrupted":false}
+{"t":94.725,"speaker":"CLINIC_AGENT","text":"Is that correct?","interrupted":false}
+{"t":96.448,"speaker":"PATIENT_BOT","text":"Yes, that's right. So I'm calling about a refill for my meloxicam. It's for my knee.","interrupted":false}
+{"t":105.771,"speaker":"CLINIC_AGENT","text":"I can't proceed further right now, but I can make sure our clinic support team follows up with you.","interrupted":false}
+{"t":111.374,"speaker":"CLINIC_AGENT","text":"I'll connect you to our patient support team. Please stay on the line.","interrupted":false}
+{"t":114.663,"speaker":"CLINIC_AGENT","text":"transferring you now. Thank you.","interrupted":false}
+{"t":116.948,"speaker":"PATIENT_BOT","text":"Oh, okay. Thank you.","interrupted":true}
+{"t":117.762,"speaker":"CLINIC_AGENT","text":"Hello. You've reached the [redacted] test line. Goodbye.","interrupted":false}
+{"t":122.383,"speaker":"PATIENT_BOT","text":"Hello? I was just transferred. I need a refill for my meloxicam.","interrupted":false}

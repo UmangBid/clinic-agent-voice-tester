@@ -1,0 +1,24 @@
+{"t":0.488,"speaker":"CLINIC_AGENT","text":"This call may be recorded for quality and training purposes.","interrupted":false}
+{"t":6.981,"speaker":"CLINIC_AGENT","text":"Thanks for calling Pivot Point Orthopedics, part of [redacted]. How may I help you today?","interrupted":false}
+{"t":13.357,"speaker":"PATIENT_BOT","text":"Hi, I'd like to register as a new patient and set up my first visit. My name is Siobhan Kowalczyk.","interrupted":false}
+{"t":20.985,"speaker":"CLINIC_AGENT","text":"You're calling from the number we have on file. Am I speaking with Gloria?","interrupted":false}
+{"t":25.523,"speaker":"PATIENT_BOT","text":"No, this is Siobhan. It's S. I. O. B. H. A. N.","interrupted":false}
+{"t":34.979,"speaker":"CLINIC_AGENT","text":"Please provide your full name.","interrupted":false}
+{"t":37.032,"speaker":"CLINIC_AGENT","text":"including your last name,","interrupted":false}
+{"t":38.176,"speaker":"CLINIC_AGENT","text":"and your date of birth?","interrupted":false}
+{"t":40.352,"speaker":"PATIENT_BOT","text":"It's Siobhan Kowalczyk. K. O. W. A. L. C. Z. Y. K. And my date of birth is December eleventh, nineteen ninety-three. Sorry, no, February. February eleventh.","interrupted":false}
+{"t":54.284,"speaker":"CLINIC_AGENT","text":"Just to confirm, your name is Siobhan Kowalczyk, and your date of birth is February eleventh nineteen ninety three.","interrupted":false}
+{"t":60.735,"speaker":"CLINIC_AGENT","text":"Is that correct?","interrupted":false}
+{"t":62.308,"speaker":"PATIENT_BOT","text":"Yes, that's right.","interrupted":false}
+{"t":67.477,"speaker":"CLINIC_AGENT","text":"Would you like to use your phone number to look up your record?","interrupted":false}
+{"t":71.141,"speaker":"CLINIC_AGENT","text":"If so, please tell me the number you have on file with us.","interrupted":false}
+{"t":74.333,"speaker":"CLINIC_AGENT","text":"if you're not sure, just let me know, and we can confirm your name and date of birth again.","interrupted":false}
+{"t":79.757,"speaker":"PATIENT_BOT","text":"My phone number is eight zero five, five five five, zero one four nine.","interrupted":false}
+{"t":87.984,"speaker":"CLINIC_AGENT","text":"I have your name as Siobhan Kowalczyk.","interrupted":false}
+{"t":95.036,"speaker":"CLINIC_AGENT","text":"date of birth, February eleventh nineteen ninety three, and phone number, eight zero five five five five zero one four nine. Is all that correct?","interrupted":false}
+{"t":102.205,"speaker":"PATIENT_BOT","text":"Yes, that's perfect.","interrupted":false}
+{"t":116.736,"speaker":"CLINIC_AGENT","text":"I wasn't able to find your record in our system. I'll connect you to our patient support team so they can help you get registered. Please stay on the line.","interrupted":false}
+{"t":116.838,"speaker":"CLINIC_AGENT","text":"Terrific. You now. Thank you.","interrupted":false}
+{"t":119.403,"speaker":"PATIENT_BOT","text":"Oh, okay. Before you transfer me, can you tell me","interrupted":true}
+{"t":125.065,"speaker":"CLINIC_AGENT","text":"Hello. You've reached the [redacted] test line. Goodbye.","interrupted":false}
+{"t":125.848,"speaker":"PATIENT_BOT","text":"Okay, thank you so much. Bye.","interrupted":false}

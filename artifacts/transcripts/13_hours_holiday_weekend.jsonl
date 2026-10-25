@@ -1,0 +1,13 @@
+{"t":6.973,"speaker":"CLINIC_AGENT","text":"This call may be recorded for quality and training purposes. Thanks for calling Pivot Point Orthopedics, part of [redacted] -- How may I help you today?","interrupted":false}
+{"t":12.965,"speaker":"PATIENT_BOT","text":"Hi, what are your hours?","interrupted":false}
+{"t":17.678,"speaker":"CLINIC_AGENT","text":"Other point orthopedics is open Monday, Tuesday, and Thursday from nine AM to four PM, Wednesday from twelve PM to seven PM, and Friday from nine AM to twelve PM. How else can I help you?","interrupted":false}
+{"t":29.175,"speaker":"PATIENT_BOT","text":"Okay, so you're not open on weekends at all then? And are you open on Thanksgiving?","interrupted":false}
+{"t":35.733,"speaker":"CLINIC_AGENT","text":"That's right. We're closed on weekends.","interrupted":false}
+{"t":37.833,"speaker":"CLINIC_AGENT","text":"For holidays like Thanksgiving, the clinic is usually closed, but if you need to confirm a specific date, I can check for you. Would you like me to look up our schedule for Thanksgiving week?","interrupted":false}
+{"t":47.998,"speaker":"PATIENT_BOT","text":"Oh, okay. No, that's fine, I assume you're closed then. Can I bring my daughter in on a Saturday, though? She hurt her knee at soccer.","interrupted":false}
+{"t":56.772,"speaker":"CLINIC_AGENT","text":"We're not open on Saturdays, but we can help your daughter during our weekday hours.","interrupted":false}
+{"t":60.879,"speaker":"CLINIC_AGENT","text":"Would you like to schedule an appointment for her?","interrupted":false}
+{"t":63.974,"speaker":"PATIENT_BOT","text":"Oh, okay. So you're not open on Saturdays at all. What about the earliest weekday after school then?","interrupted":false}
+{"t":72.27,"speaker":"CLINIC_AGENT","text":"We're open until four PM on Monday.","interrupted":false}
+{"t":74.319,"speaker":"CLINIC_AGENT","text":"Tuesday and Thursday and until seven PM on Wednesday.","interrupted":false}
+{"t":78.546,"speaker":"CLINIC_AGENT","text":"Would you like it","interrupted":false}

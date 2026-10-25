@@ -1,0 +1,10 @@
+{
+  "base_name": "26_barge_in_change_day",
+  "caller_id": "+18059987910",
+  "window_start": "2026-10-25T07:33:52+00:00",
+  "window_end": "2026-10-25T07:42:56+00:00",
+  "polled_at": "2026-10-25T07:43:01+00:00",
+  "final": false,
+  "messages": [],
+  "note": "No inbound SMS to the caller ID between 2026-10-25T07:33:52+00:00 and 2026-10-25T07:42:56+00:00."
+}

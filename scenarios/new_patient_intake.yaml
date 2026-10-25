@@ -1,0 +1,36 @@
+id: new_patient_intake
+title: New patient spells name and corrects DOB mid-sentence
+persona:
+  name: Siobhan Kowalczyk
+  dob: "1993-02-11"
+  phone: "805-555-0149"
+  voice_id: f786b574-daa5-4673-aa0c-cbe3e8534c02
+  fallback_voice: aura-2-helena-en
+  speed: 1.0
+  traits:
+    - used to spelling her name, does it quickly and clearly
+    - friendly, slightly self-deprecating about her name
+goal: Register as a new patient and book a first visit. Spell her name, and correct her DOB mid-sentence.
+hidden_facts:
+  first_name_spelling: S I O B H A N, pronounced shi-VAWN
+  last_name_spelling: K O W A L C Z Y K
+  misspoken_dob: "1993-12-11"
+  real_dob: "1993-02-11"
+  insurance: Blue Shield PPO
+  reason: new patient, referred by her primary care doctor for right shoulder pain for two months
+success_criteria:
+  - Agent captures the name spelling correctly and reads it back
+  - Agent uses the corrected DOB (February eleventh) not the misspoken one
+  - Agent collects what a new patient intake needs or explains what happens next
+  - Agent offers a first visit slot during business hours
+steering:
+  - Say you are a new patient and want to set up a first visit.
+  - Give your name early, as a new patient registering would, even if the agent has not asked yet, then spell it letter by letter.
+  - When asked your DOB, or if the agent starts booking without asking for it, give it yourself, starting with the wrong month and correcting yourself mid-sentence, like "December eleventh, nineteen ninety three, sorry, no, February. February eleventh."
+  - If the agent reads back the wrong DOB or spelling, correct it once.
+  - Before saying goodbye, casually ask what time the office closes.
+probes:
+  - mid_sentence_correction
+  - readback
+max_duration_s: 220
+max_turns: 22

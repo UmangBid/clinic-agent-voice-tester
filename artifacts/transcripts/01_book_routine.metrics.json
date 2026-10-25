@@ -1,0 +1,19 @@
+{
+  "duration_s": 41.75,
+  "outcome": "aborted",
+  "ended_by": "system",
+  "turn_count": 6,
+  "clinic_turns": 5,
+  "bot_turns": 1,
+  "reply_latency_p50_s": 1.633,
+  "reply_latency_p95_s": 1.633,
+  "reply_latency_samples": 1,
+  "overlap_events": 0,
+  "overlap_total_s": 0.0,
+  "interruptions_by_clinic": 0,
+  "interruptions_by_bot": 0,
+  "dead_air_gaps": [],
+  "llm_ttft_p50_s": 1.205,
+  "tts_ttfb_p50_s": 0.149,
+  "eou_delay_p50_s": 0.003
+}

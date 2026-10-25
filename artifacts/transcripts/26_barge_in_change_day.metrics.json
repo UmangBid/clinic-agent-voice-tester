@@ -1,0 +1,45 @@
+{
+  "duration_s": 205.79,
+  "outcome": "clinic_hangup",
+  "ended_by": "clinic",
+  "turn_count": 32,
+  "clinic_turns": 20,
+  "bot_turns": 12,
+  "reply_latency_p50_s": 0.778,
+  "reply_latency_p95_s": 1.208,
+  "reply_latency_samples": 11,
+  "overlap_events": 2,
+  "overlap_total_s": 1.68,
+  "interruptions_by_clinic": 0,
+  "interruptions_by_bot": 0,
+  "dead_air_gaps": [
+    {
+      "start_s": 18.95,
+      "duration_s": 3.79,
+      "during_probe": false
+    },
+    {
+      "start_s": 34.52,
+      "duration_s": 4.37,
+      "during_probe": false
+    },
+    {
+      "start_s": 106.73,
+      "duration_s": 4.31,
+      "during_probe": false
+    },
+    {
+      "start_s": 147.78,
+      "duration_s": 4.16,
+      "during_probe": false
+    },
+    {
+      "start_s": 169.0,
+      "duration_s": 5.79,
+      "during_probe": false
+    }
+  ],
+  "llm_ttft_p50_s": 0.419,
+  "tts_ttfb_p50_s": 0.115,
+  "eou_delay_p50_s": 0.002
+}

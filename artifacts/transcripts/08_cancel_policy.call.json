@@ -1,0 +1,20 @@
+{
+  "call_number": 8,
+  "run_id": "run-20261023-005133",
+  "scenario_id": "cancel_policy",
+  "room": "clinic-test-08-cancel-policy-65cf2b",
+  "base_name": "08_cancel_policy",
+  "pilot": false,
+  "outcome": "clinic_hangup",
+  "end_reason": "clinic side disconnected, goal in_progress",
+  "goal_status": "in_progress",
+  "started_at": 1792742427.4162614,
+  "answered_at": 1792742438.662223,
+  "ended_at": 1792742579.2494879,
+  "duration_s": 140.59,
+  "turns": 10,
+  "dial_attempts": 1,
+  "filter_events": [],
+  "probes_fired": [],
+  "error": null
+}

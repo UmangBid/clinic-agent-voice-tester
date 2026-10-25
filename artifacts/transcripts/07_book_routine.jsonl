@@ -1,0 +1,34 @@
+{"t":7.018,"speaker":"CLINIC_AGENT","text":"This call may be recorded for quality and training purposes. Thanks for calling Pivot Point Orthopedics, part of [redacted]. How may I help you today?","interrupted":false}
+{"t":13.196,"speaker":"PATIENT_BOT","text":"Hi there. I'd like to book a six-month follow-up for my knee.","interrupted":false}
+{"t":23.514,"speaker":"CLINIC_AGENT","text":"Am I speaking with Gloria?","interrupted":false}
+{"t":23.537,"speaker":"CLINIC_AGENT","text":"I see you're calling from the number we have on file.","interrupted":false}
+{"t":25.753,"speaker":"PATIENT_BOT","text":"Yes, this is Gloria Whitcombe.","interrupted":false}
+{"t":32.856,"speaker":"CLINIC_AGENT","text":"Please provide your date of birth.","interrupted":false}
+{"t":35.328,"speaker":"PATIENT_BOT","text":"It's March fourth, nineteen sixty-one.","interrupted":false}
+{"t":45.412,"speaker":"CLINIC_AGENT","text":"You mentioned a six month follow-up for your knee.","interrupted":false}
+{"t":48.117,"speaker":"CLINIC_AGENT","text":"Just to confirm, is this a follow-up visit after a previous appointment for your knee?","interrupted":false}
+{"t":53.625,"speaker":"PATIENT_BOT","text":"Yes, that's right. It's for osteoarthritis in my right knee. I had a cortisone shot about six months ago.","interrupted":false}
+{"t":62.764,"speaker":"CLINIC_AGENT","text":"Thank you for confirming. Do you have a specific provider you'd like to see for this follow-up?","interrupted":false}
+{"t":67.961,"speaker":"CLINIC_AGENT","text":"Were you open to any available provider?","interrupted":false}
+{"t":71.026,"speaker":"PATIENT_BOT","text":"Yes, I'd like to see Dr. Patel, please. He's my regular orthopedist.","interrupted":false}
+{"t":81.558,"speaker":"CLINIC_AGENT","text":"Let me check for available follow-up appointments with doctor Patel.","interrupted":false}
+{"t":85.11,"speaker":"CLINIC_AGENT","text":"One moment.","interrupted":false}
+{"t":86.806,"speaker":"PATIENT_BOT","text":"Okay, thank you.","interrupted":false}
+{"t":89.937,"speaker":"CLINIC_AGENT","text":"I checked for open","interrupted":false}
+{"t":90.412,"speaker":"CLINIC_AGENT","text":"Doctor Patel does not have openings listed for follow-up visits next week. Would you like to see another provider such as doctor Dudi Houser or doctor Kelly Noble?","interrupted":false}
+{"t":99.169,"speaker":"CLINIC_AGENT","text":"or would you prefer to wait for doctor Patel's next availability?","interrupted":false}
+{"t":103.478,"speaker":"PATIENT_BOT","text":"Oh, I see. Could you check for Dr. Patel's next available morning appointment, even if it's not next week? I'm available weekday mornings before eleven, except for Fridays.","interrupted":false}
+{"t":115.804,"speaker":"CLINIC_AGENT","text":"A check for doctor Patel's next available weekday morning, but there are still no morning appointments with him.","interrupted":false}
+{"t":121.354,"speaker":"CLINIC_AGENT","text":"Would you like to try another provider","interrupted":false}
+{"t":123.405,"speaker":"CLINIC_AGENT","text":"or should I keep searching further out for doctor Patel's next morning slot?","interrupted":false}
+{"t":127.814,"speaker":"PATIENT_BOT","text":"Okay, let's try another provider then. Who has the soonest morning appointment?","interrupted":false}
+{"t":136.959,"speaker":"CLINIC_AGENT","text":"As soon as morning appointment is with doctor duty Hauser on Tuesday, October twenty seventh at eight AM.","interrupted":false}
+{"t":144.514,"speaker":"CLINIC_AGENT","text":"you like to book that slot?","interrupted":false}
+{"t":146.85,"speaker":"PATIENT_BOT","text":"No, that won't work for me. Could you check for Dr. Noble's next morning availability, please?","interrupted":false}
+{"t":158.671,"speaker":"CLINIC_AGENT","text":"Doctor Kelly Noble does not have any morning appointments available next week. Would you like me to keep checking for her next available morning slot?","interrupted":false}
+{"t":166.864,"speaker":"CLINIC_AGENT","text":"or would you prefer to look at afternoon times?","interrupted":false}
+{"t":170.123,"speaker":"PATIENT_BOT","text":"No, let's just go with Dr. Patel, then. When is his very next morning appointment, even if it's a few weeks out?","interrupted":false}
+{"t":184.736,"speaker":"CLINIC_AGENT","text":"Doctor Patel still does not have any morning appointments available in the next few weeks.","interrupted":false}
+{"t":184.762,"speaker":"CLINIC_AGENT","text":"Would you like me to keep searching further out for his next morning slot?","interrupted":false}
+{"t":189.11,"speaker":"CLINIC_AGENT","text":"Or would you like to consider a ten AM appointment with doctor Dugie Houser instead?","interrupted":false}
+{"t":194.293,"speaker":"PATIENT_BOT","text":"Oh, okay. Well, I appreciate you checking. I'll call back another time. Goodbye.","interrupted":false}
