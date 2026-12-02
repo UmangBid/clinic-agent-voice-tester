@@ -150,7 +150,3 @@ About $4 to $5 in total.
 | `docs/IMPLEMENTATION_NOTES.md` | Smaller implementation choices |
 | `docs/AUDIT_REPORT.md` | The pre-launch audit and the requirements checklist |
 
-## Videos
-
-- Walkthrough of the project: https://www.loom.com/share/19499e0fa1c54c99b411b23e7d225394
-- Debugging a test with AI, prompt by prompt: https://www.loom.com/share/e39defc1ac02409496e26718134345c6
